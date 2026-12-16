@@ -1,0 +1,7 @@
+=== conv2d-cal.tflite  in[1, 80, 80, 16] uint8 -> out[1, 40, 40, 128] ===
+  NPU: distinct=256 nonzero=204248/204800 min=0 max=255 first16=[119, 136, 164, 113, 148, 201, 98, 141, 114, 136, 151, 99, 144, 113, 130, 67]
+  CPU: distinct=256 nonzero=204248/204800 min=0 max=255 first16=[119, 136, 164, 113, 148, 201, 98, 141, 114, 136, 151, 99, 144, 113, 130, 67]
+  RESULT: match=False  maxdiff=1  NPU_distinct=256 (computes)
+NPU top5: [(550, 4.0), (770, 4.0), (500, 3.0), (721, 3.0), (513, 3.0)]   (129.5 ms)
+CPU top5: [(550, 4.0), (770, 4.0), (500, 3.0), (624, 3.0), (552, 3.0)]   (155.9 ms)
+RESULT: maxdiff=1 exact=99.2%  top1_match=True
